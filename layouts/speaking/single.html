@@ -47,6 +47,13 @@
   	</a>
 	</p>
 	{{ end }}
+    {{ with .Params.slides_url }}
+    <p class="talk-official-link">
+      <a href="{{ . }}" target="_blank" rel="noopener noreferrer">
+        Download slides (PDF) ↗
+      </a>
+    </p>
+    {{ end }}
   </header>
 
   <div class="post-content">
