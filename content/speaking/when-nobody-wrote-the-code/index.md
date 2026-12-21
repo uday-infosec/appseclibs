@@ -9,6 +9,7 @@ location: "San Francisco, California, USA"
 presentation_date: "November 6, 2026"
 venue: "Grand Ballroom B, Street Level"
 presentation_time: "2:15 PM – 3:00 PM PST"
+slides_url: "/speaking/when-nobody-wrote-the-code/slides.pdf"
 tags:
   - AI Security
   - Application Security
